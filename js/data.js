@@ -74,7 +74,8 @@ export const RUN_WEEKS = [
     ["2026-11-28", "tempo", "10 km con final", "Domingo. 6 km suaves + 4 km a ritmo carrera. Último entreno largo antes de París.", "<150 → 6:50/km", true, "2026-11-29",
       { km: "10,06", time: "1:16:14", hr: "158", text: "Progresivo: 8:44 · 8:27 · 8:24 · 8:04 · 8:05 · 7:40 · 7:07 · 6:36 · 6:29 · 6:17. Últimos 3 km a 6:27/km de media con el pulso en 160–171 (máx. 171): más rápido que el ritmo objetivo y sin pasar de 172. La mejor sesión del plan. Dos días después de la molestia en la pierna derecha." }]] },
   { n: 9, focus: "Descarga: llegar fresca", s: [
-    ["2026-11-30", "fast", "4 × 1 km", "Jueves (esta semana no hay hybrid). Recuperación 2'. Sensaciones, no cansancio: si la pierna derecha molesta en el calentamiento, no se hacen.", "6:30/km", false, "2026-12-03"],
+    ["2026-11-30", "fast", "4 × 1 km", "Jueves (esta semana no hay hybrid). Recuperación 2'. Sensaciones, no cansancio: si la pierna derecha molesta en el calentamiento, no se hacen.", "6:45–6:50/km", true, "2026-12-03",
+      { km: "5,75", time: "44:18", hr: "158", text: "Series: 6:41 · 6:44 · 6:27 · 6:25, con 2' de recuperación y 4 °. Calentamiento de 1,2 km (8:05). Las dos primeras, clavadas a ritmo de París; las dos últimas, más rápidas de lo pedido y sin esfuerzo aparente. Pierna derecha bien. Último entreno de calidad antes de París." }],
     ["2026-12-02", "easy", "Rodaje 25' + rectas", "25' suaves + 4 × 20\" ágiles.", "<150 ppm", true, "2026-12-01",
       { km: "3,64", time: "30:28", hr: "143", text: "Rodaje: 3,10 km en 25:23 a 8:12/km, 142 ppm (7:39 · 8:43 · 8:10), con 8 °. Después, 5 rectas de ~20\" a 5:20–5:40/km con recuperación andando, sin pasar de 158 ppm. Pulso más bajo que en cualquier rodaje del plan." }],
     ["2026-12-05", "easy", "Activación 15'", "15' muy suaves + 3 rectas cortas. Pierna suelta.", "<145 ppm"],
