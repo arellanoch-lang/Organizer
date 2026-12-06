@@ -79,7 +79,8 @@ export const RUN_WEEKS = [
     ["2026-12-02", "easy", "Rodaje 25' + rectas", "25' suaves + 4 × 20\" ágiles.", "<150 ppm", true, "2026-12-01",
       { km: "3,64", time: "30:28", hr: "143", text: "Rodaje: 3,10 km en 25:23 a 8:12/km, 142 ppm (7:39 · 8:43 · 8:10), con 8 °. Después, 5 rectas de ~20\" a 5:20–5:40/km con recuperación andando, sin pasar de 158 ppm. Pulso más bajo que en cualquier rodaje del plan." }],
     ["2026-12-05", "easy", "Activación 15'", "15' muy suaves + 3 rectas cortas. Pierna suelta.", "<145 ppm"],
-    ["2026-12-06", "race", "Saucony 10K París", "Sigue la estrategia de carrera.", "6:50/km → 1:08:00 o menos"]] },
+    ["2026-12-06", "race", "Saucony 10K París", "Sigue la estrategia de carrera.", "6:50/km → 1:08:00 o menos", true, "2026-12-06",
+      { km: "10,14", time: "1:10:44", hr: "165", text: "¡Récord personal! Km: 7:19 · 7:07 · 7:00 · 7:09 · 7:00 · 7:03 · 7:04 · 7:04 · 6:29 · 6:28 (+0,14 km a 7:36), con 3 °. 6:59/km de media según el reloj, pulso 165 de media y máx. 178. Salida controlada, km 2–8 muy regulares en torno a 7:00 y los dos últimos, los más rápidos de la carrera: acabó fuerte y adelantando. Por encima de 1h08: el ritmo de los km 4–8 se quedó en 7:00–7:09 en lugar de 6:50." }]] },
 ];
 
 export const RUN_STRATEGY = [
