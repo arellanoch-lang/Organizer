@@ -1,7 +1,7 @@
-// Contenido fijo de los planes (el 10K sale del artefacto «Plan 10K París»).
+// Contenido fijo de los planes (el 10K sale del artefacto «Plan 10K Logroño»).
 // Lo que marques como hecho se guarda aparte.
 
-export const RACE = { date: "2026-12-06", time: "09:00", name: "Saucony 10K París", goal: "1:08:00" };
+export const RACE = { date: "2027-02-07", time: "11:30", name: "En Logroño se Corre 10K", when: "domingo 7 de febrero de 2027 (fecha provisional)", goal: "1:08:00", pace: "6:45/km" };
 
 // Hybrid: clase fija martes y jueves a las 19:00 (se repite todas las semanas).
 export const HYBRID = { from: "2026-10-06", days: [2, 4], time: "19:00", title: "Hybrid" };
@@ -10,8 +10,8 @@ export const HYBRID = { from: "2026-10-06", days: [2, 4], time: "19:00", title: 
 export const WARMUP = "12 sentadillas, 10 zancadas por pierna, 15 elevaciones de gemelo, 30\" de plancha y 10 puentes de glúteo.";
 
 export const ZONES = [
-  { k: "easy", name: "Suave", num: "<150 ppm", txt: "9:00–9:45/km. Andar cuando pase de 150." },
-  { k: "tempo", name: "Umbral", num: "160–170 ppm", txt: "6:40–6:45/km. Cómodamente duro, sin pasar de 170." },
+  { k: "easy", name: "Suave", num: "<150 ppm", txt: "8:15–9:00/km. Andar cuando pase de 150." },
+  { k: "tempo", name: "Umbral", num: "160–170 ppm", txt: "6:40–6:50/km. Cómodamente duro, sin pasar de 170." },
   { k: "fast", name: "Series", num: ">170 ppm", txt: "6:15–6:30/km. Fuerte pero controlado." },
 ];
 
@@ -19,7 +19,7 @@ export const ZONES = [
 // La fecha del plan identifica la sesión (no cambiarla). Si se hizo otro día,
 // va en «fecha real». «Cómo fue» rellena el desplegable 📝 con lo que se hizo
 // (lo que escribas en el móvil tiene prioridad).
-export const RUN_WEEKS = [
+const PARIS_WEEKS = [
   { n: 1, focus: "Diagnóstico y empezar a ir suave de verdad", s: [
     ["2026-10-05", "test", "Test 3 km", "Hecho: 6:51 – 7:16 – 6:32 (2,5 km reales). FC máx. 187.", "", true, "",
       { km: "3,89", time: "28:32", hr: "168", text: "Salida rápida, bajón en el 2.º km y final apretado. Con 25 °. Estimación de 10K: 1h10–1h13." }],
@@ -83,22 +83,69 @@ export const RUN_WEEKS = [
       { km: "10,14", time: "1:10:44", hr: "165", text: "¡Récord personal! Tiempo oficial: 1:10:44. Km: 7:19 · 7:07 · 7:00 · 7:09 · 7:00 · 7:03 · 7:04 · 7:04 · 6:29 · 6:28 (+0,14 km a 7:36), con 3 °. 6:59/km de media según el reloj, pulso 165 de media y máx. 178. Salida controlada, km 2–8 muy regulares en torno a 7:00 y los dos últimos, los más rápidos de la carrera: acabó fuerte y adelantando. Por encima de 1h08: el ritmo de los km 4–8 se quedó en 7:00–7:09 en lugar de 6:50." }]] },
 ];
 
+export const RUN_WEEKS = [
+  { n: 1, focus: "Recuperación de París", s: [
+    ["2026-12-10", "easy", "Rodaje suave 35–40'", "Recuperación de París. Por pulso, andando en las cuestas. Sin mirar el ritmo.", "<150 ppm"],
+    ["2026-12-12", "easy", "Rodaje suave 30'", "Último día de recuperación. Pierna suelta.", "<150 ppm"]] },
+  { n: 2, focus: "Volver al ritmo", s: [
+    ["2026-12-14", "easy", "Rodaje 35' + rectas", "35' suaves + 4 rectas de 20\".", "<150 ppm"],
+    ["2026-12-16", "fast", "5 × 1 km", "Recuperación 2' trotando. En llano.", "6:30/km"],
+    ["2026-12-19", "easy", "Largo 8 km", "Suave. Parte por camino de tierra, como en Logroño.", "<150 ppm"]] },
+  { n: 3, focus: "Umbral y volumen", s: [
+    ["2026-12-21", "easy", "Rodaje 40'", "40' suaves.", "<150 ppm"],
+    ["2026-12-23", "tempo", "3 × 8' a umbral", "Recuperación 2' trotando.", "6:40–6:50/km · 160–170 ppm"],
+    ["2026-12-26", "easy", "Largo 9 km", "Suave, sin mirar el ritmo.", "<150 ppm"]] },
+  { n: 4, focus: "Navidad: velocidad y despedir el año", s: [
+    ["2026-12-28", "fast", "6 × 800 m", "Recuperación 2' trotando. En llano.", "6:15/km"],
+    ["2026-12-30", "easy", "Rodaje 30' + rectas", "Suave, para llegar fresca a la San Silvestre.", "<150 ppm"],
+    ["2026-12-31", "race", "San Silvestre de Corella", "Por diversión, para acabar bien el año. Sin mirar el reloj: cuenta como rodaje.", "Disfrutar"],
+    ["2027-01-02", "easy", "Largo 10 km", "Suave.", "<150 ppm"]] },
+  { n: 5, focus: "Ritmo de carrera", s: [
+    ["2027-01-04", "easy", "Rodaje 35'", "35' suaves.", "<150 ppm"],
+    ["2027-01-06", "tempo", "3 × 2 km a ritmo de carrera", "Recuperación 3' trotando. Es día de Reyes: si no puedes, muévelo al jueves.", "6:45/km · ≤172 ppm"],
+    ["2027-01-09", "tempo", "10 km con final", "7 km suaves + 3 km a ritmo de carrera.", "<150 → 6:45/km"]] },
+  { n: 6, focus: "La semana más cargada", s: [
+    ["2027-01-11", "fast", "6 × 1 km", "Recuperación 2' trotando. En llano.", "6:25/km"],
+    ["2027-01-13", "easy", "Rodaje 40'", "40' suaves.", "<150 ppm"],
+    ["2027-01-16", "easy", "Largo 11 km", "El más largo del plan. Suave.", "<150 ppm"]] },
+  { n: 7, focus: "Ensayo general: 10K del Roscón", s: [
+    ["2027-01-18", "easy", "Rodaje 40' + rectas", "40' suaves + 4 rectas de 20\".", "<150 ppm"],
+    ["2027-01-20", "tempo", "2 × 3 km a ritmo de carrera", "Recuperación 3' trotando.", "6:45/km · ≤172 ppm"],
+    ["2027-01-23", "easy", "Descanso o 20' muy suaves", "Opcional. Prepara ropa y desayuno como si fuera Logroño.", "<145 ppm"],
+    ["2027-01-24", "race", "10K del Roscón (Zaragoza)", "Ensayo de Logroño: km 1–8 a 6:45, sin ir a tope; si en el km 8 vas bien, aprieta un poco. Comprueba la hora de salida en la web.", "6:45/km"]] },
+  { n: 8, focus: "Afinar", s: [
+    ["2027-01-25", "easy", "Rodaje 30' suave", "Recuperación del Roscón.", "<150 ppm"],
+    ["2027-01-27", "fast", "5 × 1 km", "Recuperación 2' trotando.", "6:25/km"],
+    ["2027-01-30", "tempo", "8 km con final", "5 km suaves + 3 km a ritmo de carrera.", "<150 → 6:45/km"]] },
+  { n: 9, focus: "Descarga: llegar fresca", s: [
+    ["2027-02-01", "fast", "4 × 1 km", "Recuperación 2'. Sensaciones, no cansancio.", "6:45/km"],
+    ["2027-02-03", "easy", "Rodaje 25' + rectas", "25' suaves + 4 rectas de 20\". El jueves, hybrid sin piernas.", "<150 ppm"],
+    ["2027-02-06", "easy", "Activación 15'", "15' muy suaves + 3 rectas cortas.", "<145 ppm"],
+    ["2027-02-07", "race", "En Logroño se Corre 10K", "Fecha provisional. Sigue la estrategia de carrera.", "6:45/km → menos de 1:08:00"]] },
+];
+
+// Planes anteriores: se ven plegados al final de la pestaña.
+export const RUN_ARCHIVE = [
+  { id: "paris", title: "Historial: Saucony 10K París · 1:10:44 (6 dic 2026)", weeks: PARIS_WEEKS },
+];
+
 export const RUN_STRATEGY = [
-  ["Km 1–3", "6:55/km. Sales con la emoción y la gente: frénate aunque te parezca lento."],
-  ["Km 4–8", "6:50/km. Mira el ritmo de vuelta cada km, no el instantáneo, y no sigas a nadie."],
-  ["Km 9–10", "Si te queda energía, aprieta lo que puedas. Objetivo: 1h08 o menos, acabando fuerte y adelantando."],
-  ["Antes", "Desayuno ensayado 2,5–3 h antes. Nada nuevo ese día: ni zapatillas, ni geles, ni ropa."],
+  ["Km 1–2", "6:55/km. Salida en el Espolón con mucha gente: frénate, como en París."],
+  ["Km 3–8", "6:45/km. Ritmo de vuelta cada km. En los tramos de tierra, ve por sensaciones y no persigas el ritmo."],
+  ["Km 9–10", "Aprieta lo que te quede. En París tus dos últimos km fueron los más rápidos: repítelo."],
+  ["Antes", "Salida a las 11:30 (por confirmar): desayuno ensayado sobre las 8:30–9:00. Nada nuevo ese día."],
 ];
 
 export const RUN_RULES = [
   "En series y umbral: 10–15' de calentamiento suave antes y 10' de trote o andar después.",
-  "Garmin configurado con FC máxima 188 y zonas a medida (9 oct): zona 2 = suave, zona 4 = umbral, zona 5 = series.",
-  "Los días suaves son suaves. Si las pulsaciones pasan de 150, anda 30–60 segundos y vuelve a trotar. Andar es parte del entreno.",
+  "Garmin con FC máxima 188 y zonas a medida: zona 2 = suave, zona 4 = umbral, zona 5 = series. Vuelta automática a 1 km.",
+  "Los días suaves son suaves. Si las pulsaciones pasan de 150, anda 30–60 segundos y vuelve a trotar.",
   "Series y umbral en llano (por ejemplo, La Estanca). En cuesta, guíate por las pulsaciones, no por el ritmo.",
-  "Constancia por encima de todo: 3 sesiones cada semana, sin parones de varias semanas.",
-  "Si tienes dolor (no cansancio) que cambia tu forma de correr, para y avisa.",
+  "Días: lunes, miércoles y sábado. Si te saltas el lunes, esa semana corres miércoles, viernes y domingo.",
+  "En Navidad, si una semana solo puedes salir dos días, prioriza la sesión de ritmo y el largo.",
   "Si te saltas una sesión, no la recuperes: sigue con la siguiente.",
-  "Tras el test del 2 de noviembre se ajustan ritmos, y si vas muy bien se revisa el objetivo.",
+  "Si tienes dolor (no cansancio) que cambia tu forma de correr, para y avisa.",
+  "La fecha de Logroño es provisional hasta que la publique la organización.",
 ];
 
 // Instagram: el calendario antiguo se ha borrado. El nuevo se cargará aquí.

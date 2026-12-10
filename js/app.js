@@ -1,4 +1,4 @@
-import { RACE, HYBRID, WARMUP, ZONES, RUN_WEEKS, RUN_STRATEGY, RUN_RULES, IG, OFFER_PAY, OFFER_HIGHLIGHTS } from "./data.js";
+import { RACE, HYBRID, WARMUP, ZONES, RUN_WEEKS, RUN_ARCHIVE, RUN_STRATEGY, RUN_RULES, IG, OFFER_PAY, OFFER_HIGHLIGHTS } from "./data.js";
 import { state, save, replaceState, uid } from "./store.js";
 import { photos, loadPhotos, addPhoto, deletePhoto, exportPhotos, importPhotos } from "./photos.js";
 
@@ -345,14 +345,24 @@ function runProgress(sessions) {
   </section>`;
 }
 
+// Planes anteriores, plegados: solo los entrenos que tienen «Cómo fue».
+function runArchive(a) {
+  const rows = a.weeks.flatMap(w => w.s).map(r => ({ date: r[6] || r[0], title: r[2], n: { ...(r[7] || {}), ...(state.runNotes["s" + r[0]] || {}) } }))
+    .filter(r => r.n.km || r.n.time || r.n.text);
+  return `<details class="card" data-keep="arch-${esc(a.id)}"><summary>${esc(a.title)}</summary>
+    <div class="tbl-wrap"><table class="tbl data"><thead><tr><th>Día</th><th>Entreno</th><th>Km</th><th>Tiempo</th><th>Pulso</th></tr></thead><tbody>
+    ${rows.map(r => `<tr><td>${fd(r.date)}</td><td>${esc(r.title)}</td><td>${esc(r.n.km || "—")}</td><td>${esc(r.n.time || "—")}</td><td>${esc(r.n.hr || "—")}</td></tr>`).join("")}
+    </tbody></table></div></details>`;
+}
+
 function viewCorrer() {
   const sessions = runSessions();
   const days = daysToRace();
   const t = today();
   return `<header class="bib">
-      <p class="eyebrow">${esc(RACE.name)} · domingo 6 de diciembre de 2026</p>
+      <p class="eyebrow">${esc(RACE.name)} · ${esc(RACE.when)}</p>
       <h1>Objetivo <span>${RACE.goal}</span></h1>
-      <div class="facts"><span>Ritmo <b>6:50/km</b></span><span>Días <b>L · X · S</b></span><span>FC máx. <b>188</b></span>${days > 0 ? `<span>Faltan <b>${days} días</b></span>` : `<span><b>¡Día de carrera!</b></span>`}</div>
+      <div class="facts"><span>Ritmo <b>${esc(RACE.pace)}</b></span><span>Días <b>L · X · S</b></span><span>FC máx. <b>188</b></span>${days > 0 ? `<span>Faltan <b>${days} días</b></span>` : `<span><b>¡Día de carrera!</b></span>`}</div>
     </header>
     ${runProgress(sessions)}
     <details class="card" data-keep="zones"><summary>Zonas de pulso</summary><div class="zones">${ZONES.map(z => `<div class="zone" style="--c:var(--r-${z.k})"><strong>${z.name}</strong><span class="mono">${esc(z.num)}</span><small>${esc(z.txt)}</small></div>`).join("")}</div></details>
@@ -372,7 +382,8 @@ function viewCorrer() {
     }).join("")}
     <section><h2>Calentamiento y hybrid</h2><div class="card"><p><b>Días de rodaje suave:</b> antes de salir, ${esc(WARMUP)}</p><p class="muted">Martes y jueves: hybrid a las ${HYBRID.time}. Aparece en «Mi día», donde puedes marcarlo o cambiarlo de día.</p></div></section>
     <section><h2>Estrategia de carrera</h2><div class="card"><table class="tbl">${RUN_STRATEGY.map(([a, b]) => `<tr><td class="mono">${a}</td><td>${esc(b)}</td></tr>`).join("")}</table></div></section>
-    <section><h2>Reglas del plan</h2><ul class="card rules">${RUN_RULES.map(r => `<li>${esc(r)}</li>`).join("")}</ul></section>`;
+    <section><h2>Reglas del plan</h2><ul class="card rules">${RUN_RULES.map(r => `<li>${esc(r)}</li>`).join("")}</ul></section>
+    ${RUN_ARCHIVE.map(a => runArchive(a)).join("")}`;
 }
 
 /* ---------- Instagram ---------- */
