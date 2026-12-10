@@ -85,7 +85,8 @@ const PARIS_WEEKS = [
 
 export const RUN_WEEKS = [
   { n: 1, focus: "Recuperación de París", s: [
-    ["2026-12-10", "easy", "Rodaje suave 35–40'", "Recuperación de París. Por pulso, andando en las cuestas. Sin mirar el ritmo.", "<150 ppm"],
+    ["2026-12-10", "easy", "Rodaje suave 35–40'", "Recuperación de París. Por pulso, andando en las cuestas. Sin mirar el ritmo.", "<150 ppm", true, "",
+      { km: "3,78", time: "31:54", hr: "151", text: "En Alfaro, con 11 °. 8:26/km de media, máx. 168 ppm. Los primeros 13' en bajada (de 325 a 289 m) y después casi llano. El pulso pasó de 150 en la segunda mitad y la cadencia bajó de 158–162 a unos 150: algo rápido para un día de recuperación." }],
     ["2026-12-12", "easy", "Rodaje suave 30'", "Último día de recuperación. Pierna suelta.", "<150 ppm"]] },
   { n: 2, focus: "Volver al ritmo", s: [
     ["2026-12-14", "easy", "Rodaje 35' + rectas", "35' suaves + 4 rectas de 20\".", "<150 ppm"],
