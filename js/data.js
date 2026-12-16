@@ -90,9 +90,10 @@ export const RUN_WEEKS = [
     ["2026-12-12", "easy", "Rodaje suave 30'", "Último día de recuperación. Pierna suelta.", "<150 ppm", true, "2026-12-13",
       { km: "4,92", time: "37:11", hr: "165", text: "Libre y durmiendo poco, con 8 °. Km: 7:44 · 9:07 · 7:24 · 6:31 · 7:00 (0,92). Primeros 19' a trozos y sin pasar de 165; últimos 18' seguidos a 6:20–7:00 con el pulso en 175–181. Más un entreno de ritmo que de recuperación." }]] },
   { n: 2, focus: "Volver al ritmo", s: [
-    ["2026-12-14", "easy", "Rodaje 35' + rectas", "35' suaves + 4 rectas de 20\".", "<150 ppm"],
-    ["2026-12-16", "fast", "5 × 1 km", "Recuperación 2' trotando. En llano.", "6:30/km"],
-    ["2026-12-19", "easy", "Largo 8 km", "Suave. Parte por camino de tierra, como en Logroño.", "<150 ppm"]] },
+    ["2026-12-14", "easy", "Rodaje 35' + rectas", "35' suaves + 4 rectas de 20\".", "<150 ppm", true, "2026-12-16",
+      { km: "3,47", time: "31:28", hr: "154", text: "35' suaves, pero el reloj se apagó un rato y solo grabó 3,04 km en 26:37 (8:36 · 8:41 · 8:58). Pulso de 155–158 casi plano y 160–170 al arrancar: parece el sensor enganchando la cadencia con el frío, no esfuerzo real. Después, 4 rectas de ~20\" a 4:35–5:00/km (máx. 163 ppm), bien recuperadas." }],
+    ["2026-12-16", "fast", "5 × 1 km", "Viernes (esta semana, X · V · D). Recuperación 2' trotando. En llano.", "6:30/km", false, "2026-12-18"],
+    ["2026-12-19", "easy", "Largo 8 km", "Domingo. Suave. Parte por camino de tierra, como en Logroño.", "<150 ppm", false, "2026-12-20"]] },
   { n: 3, focus: "Umbral y volumen", s: [
     ["2026-12-21", "easy", "Rodaje 40'", "40' suaves.", "<150 ppm"],
     ["2026-12-23", "tempo", "3 × 8' a umbral", "Recuperación 2' trotando.", "6:40–6:50/km · 160–170 ppm"],
