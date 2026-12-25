@@ -97,7 +97,7 @@ export const RUN_WEEKS = [
     ["2026-12-19", "easy", "Largo 8 km", "Domingo. Suave. Parte por camino de tierra, como en Logroño.", "<150 ppm", false, "2026-12-20"]] },
   { n: 3, focus: "Umbral y volumen", s: [
     ["2026-12-21", "easy", "Rodaje 40'", "40' suaves.", "<150 ppm", true, "2026-12-24",
-      { km: "4,91", time: "41:37", hr: "153", text: "En Cubelles, junto al mar y en llano, con 8 °. 8:28/km de media, muy regular. Pulso en 145–160; el pico de 176 en los 2 primeros minutos, a ritmo lento, parece el sensor en frío." }],
+      { km: "4,91", time: "41:37", hr: "153", text: "En Cubelles, junto al mar y en llano, con 8 °. 8:28/km de media, muy regular. Pulso en 145–160; el pico de 176 en los 2 primeros minutos, a ritmo lento, parece el sensor en frío. Al final, 2 rectas (punta de ~4:50/km)." }],
     ["2026-12-23", "tempo", "3 × 8' a umbral", "Recuperación 2' trotando.", "6:40–6:50/km · 160–170 ppm"],
     ["2026-12-26", "easy", "Largo 9 km", "Suave, sin mirar el ritmo.", "<150 ppm"]] },
   { n: 4, focus: "Navidad: velocidad y despedir el año", s: [
