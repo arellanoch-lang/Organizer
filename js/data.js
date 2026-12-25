@@ -94,11 +94,11 @@ export const RUN_WEEKS = [
       { km: "3,47", time: "31:28", hr: "154", text: "35' suaves, pero el reloj se apagó un rato y solo grabó 3,04 km en 26:37 (8:36 · 8:41 · 8:58). Pulso de 155–158 casi plano y 160–170 al arrancar: parece el sensor enganchando la cadencia con el frío, no esfuerzo real. Después, 4 rectas de ~20\" a 4:35–5:00/km (máx. 163 ppm), bien recuperadas." }],
     ["2026-12-16", "fast", "5 × 1 km", "Viernes (esta semana, X · V · D). Recuperación 2' trotando. En llano.", "6:30/km", true, "2026-12-18",
       { km: "4,51", time: "35:05", hr: "166", text: "4 series en lugar de 5: 6:37 · 6:49 · 6:46 · 6:41, con 2' de recuperación. Pulso en 170–178 en las series (el pico de 196 al empezar la 4.ª es del sensor). 10–15\" más lento que el objetivo, con alguna subida suave. Sin calentamiento grabado." }],
-    ["2026-12-19", "easy", "Largo 8 km", "Domingo. Suave. Parte por camino de tierra, como en Logroño.", "<150 ppm", false, "2026-12-20"]] },
+    ["2026-12-19", "easy", "Largo 8 km", "No se hizo: imposible correr entre el 19 y el 23.", "—", false, "2026-12-20"]] },
   { n: 3, focus: "Umbral y volumen", s: [
     ["2026-12-21", "easy", "Rodaje 40'", "40' suaves.", "<150 ppm", true, "2026-12-24",
       { km: "4,91", time: "41:37", hr: "153", text: "En Cubelles, junto al mar y en llano, con 8 °. 8:28/km de media, muy regular. Pulso en 145–160; el pico de 176 en los 2 primeros minutos, a ritmo lento, parece el sensor en frío. Al final, 2 rectas (punta de ~4:50/km)." }],
-    ["2026-12-23", "tempo", "3 × 8' a umbral", "Recuperación 2' trotando.", "6:40–6:50/km · 160–170 ppm"],
+    ["2026-12-23", "tempo", "3 × 8' a umbral", "No se hizo: imposible correr entre el 19 y el 23.", "—"],
     ["2026-12-26", "easy", "Largo 9 km", "Suave, sin mirar el ritmo.", "<150 ppm"]] },
   { n: 4, focus: "Navidad: velocidad y despedir el año", s: [
     ["2026-12-28", "fast", "6 × 800 m", "Recuperación 2' trotando. En llano.", "6:15/km"],
