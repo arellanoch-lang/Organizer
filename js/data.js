@@ -100,7 +100,8 @@ export const RUN_WEEKS = [
       { km: "4,91", time: "41:37", hr: "153", text: "En Cubelles, junto al mar y en llano, con 8 °. 8:28/km de media, muy regular. Pulso en 145–160; el pico de 176 en los 2 primeros minutos, a ritmo lento, parece el sensor en frío. Al final, 2 rectas (punta de ~4:50/km)." }],
     ["2026-12-23", "tempo", "3 × 8' a umbral", "Recuperación 2' trotando.", "6:40–6:50/km · 160–170 ppm", true, "2026-12-25",
       { km: "5,07", time: "40:00", hr: "160", text: "En Cubelles, junto al mar, con 14 °. Calentamiento de 1,08 km a ~9:15. Bloques de 8': 1,19 km a ~6:42 · 1,20 km a ~6:38 · 1,18 km a ~6:46, con 2' trotando entre ellos. Muy regular y dentro del ritmo objetivo. Pulso en 160–172 en los dos primeros y subiendo hasta 178–180 al final del tercero." }],
-    ["2026-12-26", "easy", "Largo 9 km", "Domingo (el sábado, descanso tras el umbral). Suave, sin mirar el ritmo.", "<150 ppm", false, "2026-12-27"]] },
+    ["2026-12-26", "easy", "Largo 9 km", "Domingo (el sábado, descanso tras el umbral). Suave, sin mirar el ritmo.", "<150 ppm", true, "2026-12-28",
+      { km: "8,03", time: "1:06:58", hr: "151", text: "Hecho el lunes en Cubelles, junto al mar, con 11 °: 8 km en lugar de 9. Km: 8:28 · 8:13 · 8:12 · 8:05 · 8:19 · 8:29 · 8:26 · 8:28 (8:20/km de media), muy regular. Comparado con el largo del 25 oct (9:14/km, 149 ppm) y el del 22 nov (8:39/km, 152 ppm): casi un minuto por km más rápida con el mismo pulso." }]] },
   { n: 4, focus: "Navidad: velocidad y despedir el año", s: [
     ["2026-12-28", "fast", "6 × 800 m", "Martes (el lunes, descanso tras el largo). Recuperación 2' trotando. En llano y con calentamiento.", "6:15/km", false, "2026-12-29"],
     ["2026-12-30", "easy", "Rodaje 30' + rectas", "Suave, para llegar fresca a la San Silvestre.", "<150 ppm"],
