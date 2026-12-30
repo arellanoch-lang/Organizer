@@ -103,7 +103,7 @@ export const RUN_WEEKS = [
     ["2026-12-26", "easy", "Largo 9 km", "Domingo (el sábado, descanso tras el umbral). Suave, sin mirar el ritmo.", "<150 ppm", true, "2026-12-28",
       { km: "8,03", time: "1:06:58", hr: "151", text: "Hecho el lunes en Cubelles, junto al mar, con 11 °: 8 km en lugar de 9. Km: 8:28 · 8:13 · 8:12 · 8:05 · 8:19 · 8:29 · 8:26 · 8:28 (8:20/km de media), muy regular. Comparado con el largo del 25 oct (9:14/km, 149 ppm) y el del 22 nov (8:39/km, 152 ppm): casi un minuto por km más rápida con el mismo pulso." }]] },
   { n: 4, focus: "Navidad: velocidad y despedir el año", s: [
-    ["2026-12-28", "fast", "6 × 800 m", "Miércoles (el largo fue el lunes y el martes es descanso). Recuperación 2' trotando. En llano y con calentamiento.", "6:15/km", false, "2026-12-30"],
+    ["2026-12-28", "fast", "6 × 800 m", "Miércoles (el largo fue el lunes y el martes es descanso). Recuperación 2' trotando. En llano y con calentamiento. La primera a 6:30; si vas cómoda, el resto a 6:25. Que la sexta salga igual que la primera.", "6:25–6:30/km", false, "2026-12-30"],
     ["2026-12-30", "easy", "Rodaje 30' + rectas", "No se hace: este día pasan las 6 × 800 m.", "—"],
     ["2026-12-31", "race", "San Silvestre de Corella", "Por diversión, para acabar bien el año. A ritmo tranquilo y sin apretar: va el día después de las series.", "Disfrutar"],
     ["2027-01-02", "easy", "Largo 10 km", "Suave.", "<150 ppm"]] },
