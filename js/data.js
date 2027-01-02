@@ -107,7 +107,7 @@ export const RUN_WEEKS = [
       { km: "6,75", time: "52:07", hr: "153", text: "Hecho el 2 de enero en Corella, con 10 ° y lluvia. Calentamiento de 1 km a 8:52. Series de 800 m: 5:28 · 5:06 · 4:57 · 5:08 · 4:56 · 5:13 (6:51 · 6:23 · 6:12 · 6:25 · 6:10 · 6:31/km), con 2' trotando. De la 2.ª a la 6.ª, 6:20/km de media: más rápido que el objetivo y las 6 completas. Pulso de 165–180 en las series (máx. 184). Mucho mejor que las 5 × 800 m del 21 oct (6:16 · 6:14 · 6:38 · 6:36 y la última parada)." }],
     ["2026-12-30", "easy", "Rodaje 30' + rectas", "No se hace: este día pasan las 6 × 800 m.", "—"],
     ["2026-12-31", "race", "San Silvestre de Corella", "Por diversión, para acabar bien el año. A ritmo tranquilo y sin apretar: va el día después de las series.", "Disfrutar"],
-    ["2027-01-02", "easy", "Largo 10 km", "Suave.", "<150 ppm"]] },
+    ["2027-01-02", "easy", "Largo 10 km", "Domingo 3 (el sábado 2 se hicieron las series). Suave.", "<150 ppm", false, "2027-01-03"]] },
   { n: 5, focus: "Ritmo de carrera", s: [
     ["2027-01-04", "easy", "Rodaje 35'", "35' suaves.", "<150 ppm"],
     ["2027-01-06", "tempo", "3 × 2 km a ritmo de carrera", "Recuperación 3' trotando. Es día de Reyes: si no puedes, muévelo al jueves.", "6:45/km · ≤172 ppm"],
